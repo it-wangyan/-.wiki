@@ -14,6 +14,9 @@ Welcome to the - wiki!
 
 
 
+
+
+
 # 设计模式相关
 [设计模式二三事](https://tech.meituan.com/2022/03/10/interesting-talk-about-design-patterns.html)
 
@@ -63,3 +66,9 @@ Welcome to the - wiki!
 # 算法相关
 
 [一致性hash算法原理总结](https://blog.csdn.net/Tencent_TEG/article/details/123414758?spm=1001.2014.3001.5502)
+
+
+
+# 实际场景问题
+
+[b端保存响应慢](https://note.youdao.com/s/dBpwqxOA)
